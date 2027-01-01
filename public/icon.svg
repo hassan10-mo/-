@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="نبتتي">
+  <rect width="128" height="128" rx="30" fill="#E8F4EC" />
+  <g transform="translate(14 14)">
+    <path d="M24 84C14 54 36 22 86 14C82 60 58 84 24 84Z" fill="#46B37C" stroke="#1F6F4A" stroke-width="4" stroke-linejoin="round" />
+    <path d="M20 88C34 66 56 44 74 28" fill="none" stroke="#1F6F4A" stroke-width="4" stroke-linecap="round" />
+    <path d="M44 50C46 46 51 46 53 50" fill="none" stroke="#163024" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M60 44C62 40 67 40 69 44" fill="none" stroke="#163024" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M49 58C54 64 62 63 65 56" fill="none" stroke="#163024" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M84 42C84 42 74 56 74 63C74 69 78.5 73 84 73C89.5 73 94 69 94 63C94 56 84 42 84 42Z" fill="#8EDCB1" stroke="#1F6F4A" stroke-width="3" />
+    <circle cx="80.5" cy="61" r="2.2" fill="#FFFFFF" opacity="0.85" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "نبتتي - My Plant Studio",
+  "description": "استوديو عربي متكامل للعناية بالنباتات المنزلية والحدائق، يعمل دون إنترنت أولًا مع تشخيص فوري بالذكاء الاصطناعي، جدول ري ذكي حسب المناخ، ونسخ احتياطي بصيغة ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
